@@ -1,3 +1,5 @@
+
+
 # DB Class Exercises
 This includes materials, exercises and solutions used in the [DBclass](https://class2go.stanford.edu/db/Winter2013) offered by Stanford.
 
@@ -60,6 +62,6 @@ For example
 More detailed usage: checkout the document on the [official site](http://www.saxonica.com/documentation/using-xquery/commandline.xml) for more details.
 
 ## 4. Constains and Triggers / 5. Views
-Same as 3.SQL
+Same as 2.SQL
 
 [dbext-link]: https://github.com/vim-scripts/dbext.vim
